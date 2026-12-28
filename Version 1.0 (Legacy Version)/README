@@ -1,0 +1,17 @@
+# Student Management System (Legacy Version)
+
+A Java-based console application developed to practice the fundamentals of Object-Oriented Programming (OOP), user input handling, and basic student record management.
+
+This project represents an earlier stage of my Java programming journey, where I explored the implementation of student management functionalities and strengthened my understanding of core programming concepts.
+
+### Features
+- Basic student registration and management
+- Student record viewing
+- User input handling and validation
+- Object-Oriented Programming fundamentals
+- Console-based interaction
+
+### Purpose
+This version was created as a learning project to establish my foundation in Java programming, particularly in OOP, data handling, and application logic.
+
+**Status:** Archived — superseded by the newer implementation.
